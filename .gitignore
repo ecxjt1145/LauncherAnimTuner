@@ -1,0 +1,19 @@
+# build outputs
+out/
+.build/
+build/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# local signing key (build_termux.sh regenerates one if missing)
+keystore.jks
+*.jks
+*.keystore
+
+# IDE / OS
+.gradle/
+.idea/
+*.iml
+.DS_Store
